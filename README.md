@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm abbasqurashi-svg</h1>
+<h1 align="center">Hi 👋, I'm Muhammad Abbas sorba-svg</h1>
 <h3 align="center">Student of information Technology from Pakistan</h3>
 
 <p align="left"> <a href="https://twitter.com/abbasalay864" target="blank"><img src="https://img.shields.io/twitter/follow/abbasalay864?logo=twitter&style=for-the-badge" alt="abbasalay864" /></a> </p>
